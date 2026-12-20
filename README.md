@@ -1,4 +1,5 @@
 > 由心生发，致于无限。｜ From Heart to Infinite. From Anything to Anything.
+<img width="2720" height="1530" alt="Gemini_Generated_Image_c549175bf517b7c0" src="https://github.com/user-attachments/assets/5abff95f-9b35-47c2-b76d-6dcc60133adb" />
 
 ## Victor An | AN YI STUDIO 碳硅重构中枢 👋
 
