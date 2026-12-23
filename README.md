@@ -4,7 +4,7 @@
   <img src="./banner-zenith-2026.png" alt="Victor An | AN YI STUDIO — 讓組織一號位：把輾轉反側，變成可以交付的決策！" width="100%" />
 </p>
 
-# Victor· AN ｜ AN YI STUDIO 碳矽共舞中樞
+# Victor An ｜ AN YI STUDIO 碳矽共舞中樞
 
 **把輾轉反側，變成可以交付的決策。** *(Make anxious uncertainty into deliverable decisions!)*
 
@@ -16,7 +16,7 @@
 
 * **核心願景**：幫一號位有緣人構建「流動大腦」與「數字分身」，把複雜的卡點轉化為**可決策、可交付、可傳承**的結構。
 * **道源原點**：助人即助他自己（自覺覺他）。
-* **碳矽分工鐵律**：AI 承擔 99% 苦力，碳基一號位守住 1% 審美與方向取捨。
+* **碳硅分工鐵律**：AI 承擔 99% 苦力，碳基一號位守住 1% 審美與方向取捨。
 
 ---
 
