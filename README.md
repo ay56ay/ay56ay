@@ -4,7 +4,7 @@
   <img src="./banner-zenith-2026.png" alt="Victor An | AN YI STUDIO — 讓組織一號位：把輾轉反側，變成可以交付的決策！" width="100%" />
 </p>
 
-# 維克多·安 ｜ AN YI STUDIO 碳矽共舞中樞
+# Victor· AN ｜ AN YI STUDIO 碳矽共舞中樞
 
 **把輾轉反側，變成可以交付的決策。** *(Make anxious uncertainty into deliverable decisions!)*
 
@@ -40,4 +40,4 @@
 ### 📮 連結與預約
 
 * 🌐 **工作室官網**：[ay56ay.com](https://ay56ay.com)
-* 📅 **預約一號位智慧談**：[calendar.app.google](https://calendar.app.google)
+* 📅 **預約一號位智慧談**：
